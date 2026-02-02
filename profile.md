@@ -11,3 +11,5 @@
 - How teams collaborate using GitHub
 - Writing clean commit messages
 
+## Fun Fact
+I enjoy building applications that are used by my family in daily life.
